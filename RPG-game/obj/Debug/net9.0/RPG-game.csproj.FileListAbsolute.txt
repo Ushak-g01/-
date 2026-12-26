@@ -1,0 +1,4 @@
+C:\Users\student\source\repos\RPG-game\RPG-game\obj\Debug\net9.0\RPG-game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\source\repos\RPG-game\RPG-game\obj\Debug\net9.0\RPG-game.AssemblyInfoInputs.cache
+C:\Users\student\source\repos\RPG-game\RPG-game\obj\Debug\net9.0\RPG-game.AssemblyInfo.cs
+C:\Users\student\source\repos\RPG-game\RPG-game\obj\Debug\net9.0\RPG-game.csproj.CoreCompileInputs.cache
