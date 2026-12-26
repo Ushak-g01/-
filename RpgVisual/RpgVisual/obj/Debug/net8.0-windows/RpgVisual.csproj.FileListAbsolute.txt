@@ -1,0 +1,16 @@
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\bin\Debug\net8.0-windows\RpgVisual.exe
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\bin\Debug\net8.0-windows\RpgVisual.deps.json
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\bin\Debug\net8.0-windows\RpgVisual.runtimeconfig.json
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\bin\Debug\net8.0-windows\RpgVisual.dll
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\bin\Debug\net8.0-windows\RpgVisual.pdb
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\obj\Debug\net8.0-windows\RpgVisual.GameState.resources
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\obj\Debug\net8.0-windows\RpgVisual.csproj.GenerateResource.cache
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\obj\Debug\net8.0-windows\RpgVisual.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\obj\Debug\net8.0-windows\RpgVisual.AssemblyInfoInputs.cache
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\obj\Debug\net8.0-windows\RpgVisual.AssemblyInfo.cs
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\obj\Debug\net8.0-windows\RpgVisual.csproj.CoreCompileInputs.cache
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\obj\Debug\net8.0-windows\RpgVisual.dll
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\obj\Debug\net8.0-windows\refint\RpgVisual.dll
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\obj\Debug\net8.0-windows\RpgVisual.pdb
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\obj\Debug\net8.0-windows\RpgVisual.genruntimeconfig.cache
+C:\Users\Студент\Documents\GitHub\RpgVisual\RpgVisual\obj\Debug\net8.0-windows\ref\RpgVisual.dll
